@@ -1,3 +1,3 @@
 Welcome to the oscar-api wiki!
 
-[Some Topic](/wiki/Some-Topic)
+[Some Topic](https://github.com/grantoz/oscar-api/wiki/Some-Topic)
